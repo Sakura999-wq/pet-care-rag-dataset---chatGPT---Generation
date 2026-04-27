@@ -1,0 +1,8 @@
+site_name: PetCareBook
+theme:
+  name: material
+nav:
+  - 首页: README.md
+  - 急诊判断: tips/如何判断是否急诊.md
+  - 症状记录: tips/就医前如何记录症状.md
+  - RAG设计: tips/RAG父子块设计说明.md
